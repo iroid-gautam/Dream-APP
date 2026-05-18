@@ -1,6 +1,4 @@
 node_modules
-.env
-.env.*
 !.env.example
 firebase-adminsdk.json
 firebase-adminsdk*.json
@@ -17,3 +15,4 @@ public/affirmations
 public/questions
 public/strategy
 public/cubzone
+config.bat

@@ -4,8 +4,8 @@
   "description": "Booking CRUD service using Express, Sequelize, and MySQL.",
   "main": "app.js",
   "scripts": {
-    "dev": "nodemon app.js --exec babel-node",
-    "start": "babel-node app.js",
+    "dev": "node init && nodemon app.js --exec babel-node",
+    "start": "node init && babel-node app.js",
     "babel-node": "babel-node"
   },
   "keywords": [],
